@@ -178,6 +178,12 @@ h1, h2, h3 { font-family: var(--display); margin: 0; letter-spacing: .04em; }
   .card { padding: 18px; }
   .cam { bottom: 10px; left: 10px; }
 }
+@media (max-height: 520px) and (orientation: landscape) {
+  .app { grid-template-columns: minmax(0, 1fr) minmax(260px, 42%); grid-template-rows: auto 1fr; }
+  .side { border-top: 0; border-left: 1px solid var(--line); }
+  .logo { flex-basis: auto; }
+  .top { padding-block: 6px; }
+}
 </style>
 
 <div class="app">

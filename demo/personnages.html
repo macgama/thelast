@@ -34,8 +34,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .logo b { color: var(--torch); }
 .langsw { flex: none; background: transparent; color: var(--mist); border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; font: 600 12px/1 Inter, sans-serif; letter-spacing: .06em; cursor: pointer; }
 .langsw:hover { color: var(--sand); border-color: var(--sand); }
-.top nav { margin-left: auto; display: flex; gap: 6px; }
-.top nav a { text-decoration: none; color: var(--mist); font-size: 14px; padding: 6px 12px; border-radius: 999px; }
+.top nav { margin-left: auto; display: flex; gap: 6px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.top nav a { text-decoration: none; color: var(--mist); font-size: 14px; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
 .top nav a:hover, .top nav a[aria-current] { color: var(--sand); background: var(--raise); }
 
 .intro { padding-block: clamp(24px, 4vw, 48px) 14px; }
@@ -43,6 +43,8 @@ h1 { font-family: var(--display); font-size: clamp(30px, 4vw, 52px); margin: 0 0
 h1 em { font-style: normal; color: var(--torch); }
 .intro p { color: var(--mist); max-width: 760px; margin: 0 0 18px; }
 .tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.tools .seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.tools .seg button { flex: none; white-space: nowrap; }
 .seg { display: inline-flex; background: var(--deep); border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px; }
 .seg button { border: 0; background: none; border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 600; color: var(--mist); }
 .seg button[aria-pressed="true"] { background: var(--torch); color: var(--ink); }
