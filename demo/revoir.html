@@ -64,6 +64,11 @@ h1 { font-family: var(--display); font-size: clamp(28px, 5vw, 44px); line-height
 .empty { color: var(--mist); background: var(--deep); border: 1px dashed var(--line); border-radius: 14px; padding: 20px; }
 footer { color: var(--mist); font-size: 13px; padding-block: 30px 40px; }
 @media (max-width: 520px) { .logo { font-size: 16px; letter-spacing: .12em; } .top nav a { padding: 6px 7px; font-size: 13px; } .spoil { margin-left: 0; } }
+/* écran tactile : boutons assez grands pour le doigt (40 px) */
+@media (pointer: coarse) {
+  .top nav a { display: inline-flex; align-items: center; min-height: 40px; }
+  .langsw { min-height: 40px; min-width: 44px; }
+}
 </style>
 </head>
 <body>

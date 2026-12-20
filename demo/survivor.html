@@ -362,6 +362,18 @@ body.fs .fsbtn { bottom: 164px; }
 .picks.all .pick em { display: none; }
 .liveinfo { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
 .aitag { font: 600 10px var(--body); letter-spacing: .06em; color: var(--mist); border: 1px solid var(--line); border-radius: 999px; padding: 1px 7px; margin-left: 6px; vertical-align: middle; text-transform: none; }
+/* écran tactile : boutons assez grands pour le doigt (40 px) */
+@media (pointer: coarse) {
+  .navlink { display: inline-flex; align-items: center; min-height: 40px; }
+  .plan button { min-height: 36px; }
+  .langsw, .mute, .wallet { min-height: 40px; min-width: 40px; }
+  .views button { min-height: 36px; }
+  .giftbtn { min-height: 36px; }
+  .reacts button { width: 38px; height: 38px; }
+  .fsbtn { width: 40px; height: 40px; }
+  .controls .btn { min-height: 40px; }
+  .scrub { height: 28px; }
+}
 </style>
 
 <div class="intro" id="intro">

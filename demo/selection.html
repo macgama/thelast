@@ -113,6 +113,12 @@ input[type=search] { flex: 1 1 200px; max-width: 360px; background: var(--deep);
 .card .ph .fan { position: absolute; right: 8px; bottom: 8px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--danger); color: #fff; font-size: 13px; }
 @media (max-height: 520px) and (orientation: landscape) { .chips { order: 0; flex-basis: auto; } .dock .wrap { padding-block: 6px; flex-wrap: nowrap; } }
 @media (max-width: 460px) { .logo { font-size: 16px; letter-spacing: .12em; } .top nav a { padding: 6px 7px; font-size: 13px; } .top .wrap, .top { gap: 10px; } }
+/* écran tactile : boutons assez grands pour le doigt (40 px) */
+@media (pointer: coarse) {
+  .top nav a { display: inline-flex; align-items: center; min-height: 40px; }
+  .langsw { min-height: 40px; min-width: 44px; }
+  .seg button { min-height: 40px; }
+}
 </style>
 </head>
 <body>

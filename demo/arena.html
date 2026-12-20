@@ -184,6 +184,12 @@ h1, h2, h3 { font-family: var(--display); margin: 0; letter-spacing: .04em; }
   .logo { flex-basis: auto; }
   .top { padding-block: 6px; }
 }
+/* écran tactile : boutons assez grands pour le doigt (40 px) */
+@media (pointer: coarse) {
+  .ctrl button { min-width: 40px; min-height: 40px; }
+  .icon-btn { min-width: 40px; }
+  .cam button { min-height: 40px; }
+}
 </style>
 
 <div class="app">

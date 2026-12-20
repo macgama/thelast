@@ -133,6 +133,12 @@ input[type=search] { flex: 1 1 220px; max-width: 380px; background: var(--deep);
   .top nav a { padding: 6px 9px; }
 }
 @media (max-width: 460px) { .logo { font-size: 16px; letter-spacing: .12em; } .top nav a { padding: 6px 7px; font-size: 13px; } .top .wrap, .top { gap: 10px; } }
+/* écran tactile : boutons assez grands pour le doigt (40 px) */
+@media (pointer: coarse) {
+  .top nav a { display: inline-flex; align-items: center; min-height: 40px; }
+  .langsw { min-height: 40px; min-width: 44px; }
+  .tools .seg button { min-height: 40px; }
+}
 </style>
 </head>
 <body>

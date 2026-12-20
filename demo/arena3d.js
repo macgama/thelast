@@ -361,7 +361,8 @@
     function resize() {
       const w = canvas.clientWidth, h = canvas.clientHeight;
       renderer.setSize(w, h, false);
-      const aspect = w / h, span = aspect < 1 ? (VIEW / aspect) * 0.8 : VIEW;
+      // sur écran étroit (téléphone debout), on recule pour garder toute la largeur de l'arène
+      const aspect = w / h, span = Math.max(VIEW, (VIEW * 1.35) / aspect);
       camera.left = (-span * aspect) / 2; camera.right = (span * aspect) / 2; camera.top = span / 2; camera.bottom = -span / 2;
       camera.updateProjectionMatrix();
     }

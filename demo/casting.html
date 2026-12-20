@@ -45,6 +45,10 @@ details summary { cursor: pointer; }
 details p { margin: 6px 0 0; user-select: all; }
 .loading { grid-column: 1 / -1; color: var(--mist); padding: 40px 0; text-align: center; }
 @media (max-width: 480px) { main { grid-template-columns: 1fr 1fr; gap: 8px; } .views img:not(.main) { display: none; } }
+/* écran tactile : boutons assez grands pour le doigt (40 px) */
+@media (pointer: coarse) {
+  .copy { min-height: 40px; }
+}
 </style>
 </head>
 <body>
