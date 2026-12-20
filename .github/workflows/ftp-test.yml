@@ -1,0 +1,15 @@
+name: Test FTP (temporaire)
+on:
+  push:
+    branches: ['claude/ftp-test-*']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      H: ${{ secrets.FTP_SERVER }}
+    steps:
+      - run: |
+          echo "Longueur du nom de serveur : ${#H}"
+          getent ahosts "$H" | awk '{print $1}' | sort -u
+          for p in 21 22; do timeout 15 bash -c "</dev/tcp/$H/$p" && echo "port $p OUVERT" || echo "port $p FERME"; done
+          curl -s -m 10 https://ipinfo.io/json | grep -E '"(ip|country|org)"'
